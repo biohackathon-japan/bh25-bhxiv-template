@@ -17,32 +17,36 @@ YAML code with metadata. It is important to get this part correct, because other
 generation will fail. The metadata looks like this:
 
 ```yaml
-title: 'BioHackEU22 Report for Project 26: Shedding the light on unknown chemical substances'
-title_short: 'BioHackEU22 #26: unknown chemical substances'
+title: 'DBCLS BioHackathon 2025 report: Template for the very long title'
+title_short: 'BioHackJP25: How we found breakfast'
 tags:
-  - cheminformatics
-  - PubChem
-  - unknown chemical substances
+  - Semantic web
+  - Ontologies
+  - Workflows
 authors:
-  - name: Egon Willighagen
-    orcid: 0000-0001-7542-0286
+  - name: First Author
     affiliation: 1
+  - name: Last Author
+    orcid: 0000-0000-0000-0000
+    affiliation: 2
 affiliations:
-  - name: Dept of Bioinformatics - BiGCaT, NUTRIM, FHML, Maastricht University, Maastricht, NL
-    ror: 02jz4aj89
+  - name: First Affiliation
     index: 1
-date: 7 November 2022
+  - name: ELIXIR Europe
+    ror: 044rwnt51
+    index: 2
+date: 15 September 2025
 cito-bibliography: paper.bib
-event: BH22EU
-biohackathon_name: "BioHackathon Europe 2022"
-biohackathon_url:   "https://biohackathon-europe.org/"
-biohackathon_location: "Paris, France, 2022"
-group: Unknown chemical substances group
+event: BH25JP
+biohackathon_name: "DBCLS BioHackathon 2025"
+biohackathon_url:   "https://2025.biohackathon.org/"
+biohackathon_location: "Mie, Japan, 2025"
+group: YOUR-PROJECT-NAME-GOES-HERE
 # URL to project git repo --- should contain the actual paper.md:
-git_url: https://github.com/biohackrxiv/publication-template
+git_url: https://github.com/biohackathon-japan/bh25-bhxiv-template
 # This is the short authors description that is used at the
 # bottom of the generated paper (typically the first two authors):
-authors_short: Egon Willighagen \emph{et al.}
+authors_short: First Author \emph{et al.}
 ```
 
 ### Which metadata to update?
@@ -63,16 +67,7 @@ The following fields should be changed:
 Particularly important to update is the following field, which should point to
 your clone of the template, instead of the template itself:
 
-* git_url: https://github.com/biohackrxiv/publication-template
-
-#### Only update for other BioHackathons
-
-The following fields should only be changed if you are not writing for the BioHackathon Europe 2022:
-
-* event: BH22EU
-* biohackathon_name: "BioHackathon Europe 2022"
-* biohackathon_url:   "https://biohackathon-europe.org/"
-* biohackathon_location: "Paris, France, 2022"
+* git_url: https://github.com/biohackathon-japan/bh25-bhxiv-template
 
 ## Step 3: Writing the article
 
