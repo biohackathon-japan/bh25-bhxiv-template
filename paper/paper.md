@@ -1,10 +1,10 @@
 ---
-title: 'BioHackEU23 report: Template for the very long title'
-title_short: 'BioHackEU23 #26: unknown chemical substances'
+title: 'DBCLS BioHackathon 2025 report: Template for the very long title'
+title_short: 'BioHackJP25: How we found breakfast'
 tags:
-  - cheminformatics
-  - PubChem
-  - unknown chemical substances
+  - Semantic web
+  - Ontologies
+  - Workflows
 authors:
   - name: First Author
     affiliation: 1
@@ -17,24 +17,23 @@ affiliations:
   - name: ELIXIR Europe
     ror: 044rwnt51
     index: 2
-date: 8 November 2023
+date: 15 September 2025
 cito-bibliography: paper.bib
-event: BH23EU
-biohackathon_name: "BioHackathon Europe 2023"
-biohackathon_url:   "https://biohackathon-europe.org/"
-biohackathon_location: "Barcelona, Spain, 2023"
-group: Project 26
+event: BH25JP
+biohackathon_name: "DBCLS BioHackathon 2025"
+biohackathon_url:   "https://2025.biohackathon.org/"
+biohackathon_location: "Mie, Japan, 2025"
+group: YOUR-PROJECT-NAME-GOES-HERE
 # URL to project git repo --- should contain the actual paper.md:
-git_url: https://github.com/biohackrxiv/publication-template
+git_url: https://github.com/biohackathon-japan/bh25-bhxiv-template
 # This is the short authors description that is used at the
 # bottom of the generated paper (typically the first two authors):
 authors_short: First Author \emph{et al.}
 ---
 
-
 # Introduction
 
-As part of the BioHackathon Europe 2023, we here report...
+As part of the DBCLS BioHackathon 2025, we here report...
 
 ## Author information
 
